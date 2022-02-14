@@ -27,7 +27,7 @@
 - rebase
 [gitmoji](https://gitmoji.dev/)
 
-# 다음주 회의 ( 12/11 9시 )
+# 다음주 회의
 - stack 최종 선택
 - 컨벤션 통일
 - 역할 분담
